@@ -34,6 +34,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import nl.codingwithlinda.januaryrecipe.R
 import nl.codingwithlinda.januaryrecipe.design.ui.theme.JanuaryRecipeTheme
+import nl.codingwithlinda.januaryrecipe.design.ui.theme.bg
 import nl.codingwithlinda.januaryrecipe.design.ui.theme.outline
 
 
@@ -106,8 +107,8 @@ fun RecipeSearchBar(
                 .background(
                     brush = Brush.verticalGradient(
                         colors = listOf(
-                            outline,
-                            outline.copy(alpha = 0.5f)
+                            bg,
+                            outline.copy(alpha = 0.3f)
                         )
                     ),
                     shape = RoundedCornerShape(16.dp)

@@ -49,7 +49,7 @@ class RecipeListViewmodel: ViewModel() {
                 viewModelScope.launch {
                     isRefreshing.update { true }
                     //fake delay
-                    delay(3000)
+                    delay(2000)
 
                     isRefreshing.update { false }
                     allRecipes.update {
